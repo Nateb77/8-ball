@@ -2,17 +2,18 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <title>Magic Eight Ball</title>
+  <title >Magic Eight Ball</title>
     <link rel="stylesheet" type="text/css" href="style.css">
 
 </head>
 <body>
 
-  <h1> Magic Eight Ball</h1>
+  <h1 class="highlight"> Magic Eight Ball</h1>
 
-  <p>Ask a yes or no question:</p>
+  <p class="highlight">Ask a yes or no question:</p>
 
   <input 
+    class="highlight"
     type="text" 
     id="questionInput" 
     placeholder="Type your question here">
@@ -21,9 +22,11 @@
 
   <button id="askBtn">Ask the Eight Ball</button>
 
-  <h2 id="answerText"></h2>
+  <h2 id="answerText" class="highlight"></h2>
 
   <script src="script.js"></script>
-
+  <video class="hero-video" autoplay muted loop playsinline>
+      <source src="videoplayback (1).mp4" type="video/mp4">
+    </video>
 </body>
 </html>
